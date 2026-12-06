@@ -16,5 +16,7 @@ uasort($map, function ($a, $b) {
     return $b - $a;
 });
 
-$keys = array_slice(array_keys($map), 0, 3);
-echo array_product($keys) . PHP_EOL;
+$p1 = array_slice(array_keys($map), 0, 3);
+$p2 = array_slice(array_keys($map), -3);
+echo array_product($p1) . PHP_EOL; //part 1
+echo array_product($p2) . PHP_EOL; //part 2
