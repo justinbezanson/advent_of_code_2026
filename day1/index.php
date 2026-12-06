@@ -2,7 +2,6 @@
 
 $input = file_get_contents(__DIR__ . '/input.txt');
 $lines = explode("\n", $input);
-$map = [];
 
 $map = array_reduce($lines, function ($carry, $line) {
     $line = (int) trim($line);
